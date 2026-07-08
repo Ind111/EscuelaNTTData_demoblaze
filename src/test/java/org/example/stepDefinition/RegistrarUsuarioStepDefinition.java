@@ -10,10 +10,6 @@ import org.example.Tasks.RegistrarUsuario;
 import static net.serenitybdd.screenplay.actors.OnStage.theActorInTheSpotlight;
 
 public class RegistrarUsuarioStepDefinition {
-    @Given("el {actor} esta en la pagina de inicio")
-    public void elUsuarioEstaEnLaPaginaDeInicio(Actor actor) {
-        actor.attemptsTo(NavigateTo.theHomePage());
-    }
 
     @When("se registra con nu nombre de usuario {string} y contrasenia {string}")
     public void seRegistraConNuNombreDeUsuarioYContrasenia(String usuario, String password) {
