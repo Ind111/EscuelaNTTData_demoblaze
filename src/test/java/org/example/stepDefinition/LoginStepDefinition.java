@@ -18,6 +18,6 @@ public class LoginStepDefinition {
 
     @Then("se realiza el ingreso de manera exitosa")
     public void seRealizaElIngresoDeManeraExitosa() {
-        System.out.print("Exitoso");
+        System.out.println("Login Exitoso");
     }
 }
