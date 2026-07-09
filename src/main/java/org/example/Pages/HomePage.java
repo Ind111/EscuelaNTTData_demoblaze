@@ -31,4 +31,17 @@ public class HomePage extends PageObject {
             .located(By.id("loginpassword"));
     public static final Target BTN_LOGIN2 = Target.the("Boton de ingreso")
             .located(By.xpath("//button[text()='Log in']"));
+
+
+
+    //ADD TO CART
+    public static final Target PRODUCT_BY_NAME = Target.the("Producto por nombre")
+            .locatedBy("//a[@class='hrefch' and text()='{0}']");
+    public static final Target BTN_ADD_TO_CART = Target.the("Boton para agregar al carrito")
+            .located(By.xpath("//a[contains(text(),'Add to cart')]"));
+    public static final Target NAV_CART = Target.the("Link para ir al carrito")
+            .located(By.id("cartur"));
+    public static final Target PRODUCT_IN_CART = Target.the("Producto dentro del carrito")
+            .locatedBy("//td[text()='{0}']");
+
 }

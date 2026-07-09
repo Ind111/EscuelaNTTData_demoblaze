@@ -9,7 +9,7 @@ import org.junit.runner.RunWith;
 @CucumberOptions(
         features = "src/test/resources/features",
         glue="org.example",
-        tags="@Login")
+        tags="@AddToCart")
 
 public class RunnerTest {
 }
